@@ -2,7 +2,7 @@
 
 Línea de tiempo digital sobre los hitos de la Ingeniería de Software, de 1945 a 2026, con transiciones al desplazar y diez ilustraciones vectoriales originales.
 
-**Ver en vivo:** https://neiber170205.github.io/linea-tiempo-ingenieria-software/
+**Ver en vivo:** https://neiber170205-rgb.github.io/linea-tiempo-ingenieria-software/
 
 ---
 
